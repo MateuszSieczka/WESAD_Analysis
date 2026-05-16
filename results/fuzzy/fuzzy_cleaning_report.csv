@@ -1,0 +1,406 @@
+run_id,method,config_id,n_attrs,feature_set_name,features_json,n_mf,mf_type,data_driven_mf,centroid_fallback,ga_weights,test_subject_id,n_rows,n_clean,n_dropped,pct_dropped,nan_hr_mean,nan_hrv_rmssd,nan_eda_scr_count,nan_eda_mean,nan_temp_mean,nan_hrv_sdnn,nan_eda_std,nan_temp_slope
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trimf,True,True,True,2,71,71,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trimf,True,True,True,3,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trimf,True,True,True,4,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trimf,True,True,True,5,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trimf,True,True,True,6,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trimf,True,True,True,7,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trimf,True,True,True,8,74,74,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trimf,True,True,True,9,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trimf,True,True,True,10,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trimf,True,True,True,11,76,76,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trimf,True,True,True,13,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trimf,True,True,True,14,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trimf,True,True,True,15,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trimf,True,True,True,16,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trimf,True,True,True,17,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trapmf,True,True,True,2,71,71,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trapmf,True,True,True,3,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trapmf,True,True,True,4,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trapmf,True,True,True,5,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trapmf,True,True,True,6,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trapmf,True,True,True,7,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trapmf,True,True,True,8,74,74,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trapmf,True,True,True,9,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trapmf,True,True,True,10,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trapmf,True,True,True,11,76,76,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trapmf,True,True,True,13,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trapmf,True,True,True,14,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trapmf,True,True,True,15,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trapmf,True,True,True,16,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,trapmf,True,True,True,17,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,gaussmf,True,True,True,2,71,71,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,gaussmf,True,True,True,3,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,gaussmf,True,True,True,4,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,gaussmf,True,True,True,5,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,gaussmf,True,True,True,6,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,gaussmf,True,True,True,7,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,gaussmf,True,True,True,8,74,74,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,gaussmf,True,True,True,9,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,gaussmf,True,True,True,10,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,gaussmf,True,True,True,11,76,76,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,gaussmf,True,True,True,13,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,gaussmf,True,True,True,14,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,gaussmf,True,True,True,15,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,gaussmf,True,True,True,16,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",3,gaussmf,True,True,True,17,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trimf,True,True,True,2,71,71,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trimf,True,True,True,3,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trimf,True,True,True,4,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trimf,True,True,True,5,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trimf,True,True,True,6,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trimf,True,True,True,7,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trimf,True,True,True,8,74,74,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trimf,True,True,True,9,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trimf,True,True,True,10,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trimf,True,True,True,11,76,76,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trimf,True,True,True,13,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trimf,True,True,True,14,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trimf,True,True,True,15,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trimf,True,True,True,16,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trimf,True,True,True,17,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trapmf,True,True,True,2,71,71,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trapmf,True,True,True,3,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trapmf,True,True,True,4,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trapmf,True,True,True,5,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trapmf,True,True,True,6,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trapmf,True,True,True,7,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trapmf,True,True,True,8,74,74,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trapmf,True,True,True,9,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trapmf,True,True,True,10,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trapmf,True,True,True,11,76,76,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trapmf,True,True,True,13,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trapmf,True,True,True,14,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trapmf,True,True,True,15,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trapmf,True,True,True,16,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,trapmf,True,True,True,17,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,gaussmf,True,True,True,2,71,71,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,gaussmf,True,True,True,3,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,gaussmf,True,True,True,4,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,gaussmf,True,True,True,5,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,gaussmf,True,True,True,6,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,gaussmf,True,True,True,7,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,gaussmf,True,True,True,8,74,74,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,gaussmf,True,True,True,9,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,gaussmf,True,True,True,10,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,gaussmf,True,True,True,11,76,76,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,gaussmf,True,True,True,13,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,gaussmf,True,True,True,14,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,gaussmf,True,True,True,15,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,gaussmf,True,True,True,16,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",5,gaussmf,True,True,True,17,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trimf,True,True,True,2,71,71,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trimf,True,True,True,3,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trimf,True,True,True,4,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trimf,True,True,True,5,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trimf,True,True,True,6,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trimf,True,True,True,7,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trimf,True,True,True,8,74,74,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trimf,True,True,True,9,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trimf,True,True,True,10,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trimf,True,True,True,11,76,76,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trimf,True,True,True,13,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trimf,True,True,True,14,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trimf,True,True,True,15,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trimf,True,True,True,16,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trimf,True,True,True,17,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trapmf,True,True,True,2,71,71,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trapmf,True,True,True,3,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trapmf,True,True,True,4,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trapmf,True,True,True,5,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trapmf,True,True,True,6,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trapmf,True,True,True,7,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trapmf,True,True,True,8,74,74,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trapmf,True,True,True,9,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trapmf,True,True,True,10,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trapmf,True,True,True,11,76,76,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trapmf,True,True,True,13,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trapmf,True,True,True,14,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trapmf,True,True,True,15,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trapmf,True,True,True,16,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,trapmf,True,True,True,17,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,gaussmf,True,True,True,2,71,71,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,gaussmf,True,True,True,3,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,gaussmf,True,True,True,4,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,gaussmf,True,True,True,5,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,gaussmf,True,True,True,6,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,gaussmf,True,True,True,7,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,gaussmf,True,True,True,8,74,74,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,gaussmf,True,True,True,9,72,72,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,gaussmf,True,True,True,10,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,gaussmf,True,True,True,11,76,76,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,gaussmf,True,True,True,13,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,gaussmf,True,True,True,14,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,gaussmf,True,True,True,15,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,gaussmf,True,True,True,16,73,73,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",7,gaussmf,True,True,True,17,75,75,0,0.0,0,0,0,,,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trimf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trimf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trimf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trimf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trimf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trimf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trimf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trimf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trimf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trimf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trimf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trimf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trimf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trimf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trimf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trapmf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trapmf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trapmf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trapmf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trapmf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trapmf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trapmf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trapmf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trapmf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trapmf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trapmf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trapmf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trapmf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trapmf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,trapmf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,gaussmf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,gaussmf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,gaussmf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,gaussmf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,gaussmf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,gaussmf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,gaussmf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,gaussmf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,gaussmf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,gaussmf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,gaussmf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,gaussmf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,gaussmf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,gaussmf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",3,gaussmf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trimf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trimf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trimf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trimf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trimf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trimf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trimf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trimf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trimf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trimf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trimf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trimf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trimf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trimf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trimf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trapmf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trapmf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trapmf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trapmf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trapmf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trapmf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trapmf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trapmf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trapmf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trapmf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trapmf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trapmf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trapmf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trapmf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,trapmf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,gaussmf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,gaussmf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,gaussmf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,gaussmf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,gaussmf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,gaussmf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,gaussmf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,gaussmf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,gaussmf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,gaussmf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,gaussmf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,gaussmf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,gaussmf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,gaussmf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",5,gaussmf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trimf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trimf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trimf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trimf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trimf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trimf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trimf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trimf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trimf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trimf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trimf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trimf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trimf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trimf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trimf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trapmf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trapmf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trapmf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trapmf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trapmf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trapmf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trapmf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trapmf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trapmf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trapmf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trapmf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trapmf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trapmf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trapmf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,trapmf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,gaussmf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,gaussmf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,gaussmf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,gaussmf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,gaussmf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,gaussmf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,gaussmf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,gaussmf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,gaussmf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,gaussmf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,gaussmf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,gaussmf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,gaussmf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,gaussmf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",7,gaussmf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trimf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trimf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trimf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trimf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trimf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trimf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trimf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trimf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trimf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trimf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trimf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trimf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trimf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trimf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trimf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trapmf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trapmf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trapmf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trapmf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trapmf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trapmf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trapmf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trapmf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trapmf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trapmf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trapmf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trapmf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trapmf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trapmf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,trapmf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,gaussmf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,gaussmf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,gaussmf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,gaussmf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,gaussmf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,gaussmf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,gaussmf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,gaussmf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,gaussmf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,gaussmf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,gaussmf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,gaussmf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,gaussmf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,gaussmf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_3mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",3,gaussmf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trimf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trimf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trimf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trimf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trimf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trimf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trimf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trimf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trimf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trimf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trimf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trimf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trimf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trimf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trimf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trapmf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trapmf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trapmf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trapmf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trapmf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trapmf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trapmf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trapmf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trapmf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trapmf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trapmf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trapmf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trapmf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trapmf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,trapmf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,gaussmf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,gaussmf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,gaussmf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,gaussmf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,gaussmf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,gaussmf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,gaussmf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,gaussmf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,gaussmf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,gaussmf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,gaussmf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,gaussmf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,gaussmf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,gaussmf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_5mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",5,gaussmf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trimf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trimf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trimf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trimf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trimf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trimf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trimf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trimf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trimf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trimf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trimf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trimf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trimf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trimf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trimf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trimf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trapmf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trapmf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trapmf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trapmf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trapmf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trapmf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trapmf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trapmf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trapmf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trapmf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trapmf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trapmf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trapmf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trapmf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_trapmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,trapmf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,gaussmf,True,True,True,2,71,71,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,gaussmf,True,True,True,3,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,gaussmf,True,True,True,4,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,gaussmf,True,True,True,5,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,gaussmf,True,True,True,6,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,gaussmf,True,True,True,7,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,gaussmf,True,True,True,8,74,74,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,gaussmf,True,True,True,9,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,gaussmf,True,True,True,10,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,gaussmf,True,True,True,11,76,76,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,gaussmf,True,True,True,13,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,gaussmf,True,True,True,14,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,gaussmf,True,True,True,15,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,gaussmf,True,True,True,16,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T180014Z,fuzzy,fuzzy_gaussmf_7mf_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",7,gaussmf,True,True,True,17,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0

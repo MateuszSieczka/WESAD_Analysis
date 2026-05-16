@@ -1,0 +1,136 @@
+run_id,method,config_id,n_attrs,feature_set_name,features_json,model,test_subject_id,n_rows,n_clean,n_dropped,pct_dropped,nan_hr_mean,nan_hrv_rmssd,nan_eda_scr_count,nan_eda_mean,nan_temp_mean,nan_hrv_sdnn,nan_eda_std,nan_temp_slope
+20260505T173100Z,ml,ml_logistic_regression_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",logistic_regression,2,71,71,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_logistic_regression_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",logistic_regression,3,73,73,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_logistic_regression_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",logistic_regression,4,72,72,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_logistic_regression_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",logistic_regression,5,73,73,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_logistic_regression_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",logistic_regression,6,73,73,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_logistic_regression_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",logistic_regression,7,73,73,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_logistic_regression_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",logistic_regression,8,74,74,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_logistic_regression_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",logistic_regression,9,72,72,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_logistic_regression_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",logistic_regression,10,75,75,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_logistic_regression_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",logistic_regression,11,76,76,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_logistic_regression_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",logistic_regression,13,75,75,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_logistic_regression_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",logistic_regression,14,75,75,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_logistic_regression_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",logistic_regression,15,75,75,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_logistic_regression_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",logistic_regression,16,73,73,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_logistic_regression_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",logistic_regression,17,75,75,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_decision_tree_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",decision_tree,2,71,71,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_decision_tree_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",decision_tree,3,73,73,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_decision_tree_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",decision_tree,4,72,72,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_decision_tree_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",decision_tree,5,73,73,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_decision_tree_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",decision_tree,6,73,73,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_decision_tree_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",decision_tree,7,73,73,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_decision_tree_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",decision_tree,8,74,74,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_decision_tree_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",decision_tree,9,72,72,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_decision_tree_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",decision_tree,10,75,75,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_decision_tree_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",decision_tree,11,76,76,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_decision_tree_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",decision_tree,13,75,75,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_decision_tree_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",decision_tree,14,75,75,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_decision_tree_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",decision_tree,15,75,75,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_decision_tree_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",decision_tree,16,73,73,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_decision_tree_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",decision_tree,17,75,75,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_random_forest_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",random_forest,2,71,71,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_random_forest_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",random_forest,3,73,73,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_random_forest_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",random_forest,4,72,72,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_random_forest_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",random_forest,5,73,73,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_random_forest_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",random_forest,6,73,73,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_random_forest_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",random_forest,7,73,73,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_random_forest_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",random_forest,8,74,74,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_random_forest_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",random_forest,9,72,72,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_random_forest_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",random_forest,10,75,75,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_random_forest_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",random_forest,11,76,76,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_random_forest_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",random_forest,13,75,75,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_random_forest_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",random_forest,14,75,75,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_random_forest_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",random_forest,15,75,75,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_random_forest_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",random_forest,16,73,73,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_random_forest_3attrs,3,3_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_scr_count""]",random_forest,17,75,75,0,0.0,0,0,0,,,,,
+20260505T173100Z,ml,ml_logistic_regression_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",logistic_regression,2,71,71,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_logistic_regression_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",logistic_regression,3,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_logistic_regression_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",logistic_regression,4,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_logistic_regression_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",logistic_regression,5,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_logistic_regression_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",logistic_regression,6,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_logistic_regression_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",logistic_regression,7,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_logistic_regression_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",logistic_regression,8,74,74,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_logistic_regression_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",logistic_regression,9,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_logistic_regression_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",logistic_regression,10,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_logistic_regression_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",logistic_regression,11,76,76,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_logistic_regression_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",logistic_regression,13,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_logistic_regression_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",logistic_regression,14,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_logistic_regression_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",logistic_regression,15,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_logistic_regression_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",logistic_regression,16,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_logistic_regression_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",logistic_regression,17,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_decision_tree_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",decision_tree,2,71,71,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_decision_tree_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",decision_tree,3,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_decision_tree_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",decision_tree,4,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_decision_tree_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",decision_tree,5,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_decision_tree_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",decision_tree,6,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_decision_tree_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",decision_tree,7,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_decision_tree_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",decision_tree,8,74,74,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_decision_tree_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",decision_tree,9,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_decision_tree_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",decision_tree,10,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_decision_tree_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",decision_tree,11,76,76,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_decision_tree_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",decision_tree,13,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_decision_tree_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",decision_tree,14,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_decision_tree_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",decision_tree,15,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_decision_tree_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",decision_tree,16,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_decision_tree_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",decision_tree,17,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_random_forest_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",random_forest,2,71,71,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_random_forest_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",random_forest,3,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_random_forest_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",random_forest,4,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_random_forest_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",random_forest,5,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_random_forest_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",random_forest,6,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_random_forest_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",random_forest,7,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_random_forest_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",random_forest,8,74,74,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_random_forest_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",random_forest,9,72,72,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_random_forest_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",random_forest,10,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_random_forest_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",random_forest,11,76,76,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_random_forest_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",random_forest,13,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_random_forest_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",random_forest,14,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_random_forest_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",random_forest,15,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_random_forest_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",random_forest,16,73,73,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_random_forest_5attrs,5,5_attrs,"[""hr_mean"", ""hrv_rmssd"", ""eda_mean"", ""eda_scr_count"", ""temp_mean""]",random_forest,17,75,75,0,0.0,0,0,0,0.0,0.0,,,
+20260505T173100Z,ml,ml_logistic_regression_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",logistic_regression,2,71,71,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_logistic_regression_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",logistic_regression,3,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_logistic_regression_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",logistic_regression,4,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_logistic_regression_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",logistic_regression,5,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_logistic_regression_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",logistic_regression,6,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_logistic_regression_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",logistic_regression,7,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_logistic_regression_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",logistic_regression,8,74,74,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_logistic_regression_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",logistic_regression,9,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_logistic_regression_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",logistic_regression,10,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_logistic_regression_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",logistic_regression,11,76,76,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_logistic_regression_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",logistic_regression,13,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_logistic_regression_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",logistic_regression,14,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_logistic_regression_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",logistic_regression,15,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_logistic_regression_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",logistic_regression,16,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_logistic_regression_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",logistic_regression,17,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_decision_tree_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",decision_tree,2,71,71,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_decision_tree_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",decision_tree,3,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_decision_tree_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",decision_tree,4,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_decision_tree_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",decision_tree,5,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_decision_tree_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",decision_tree,6,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_decision_tree_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",decision_tree,7,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_decision_tree_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",decision_tree,8,74,74,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_decision_tree_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",decision_tree,9,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_decision_tree_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",decision_tree,10,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_decision_tree_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",decision_tree,11,76,76,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_decision_tree_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",decision_tree,13,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_decision_tree_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",decision_tree,14,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_decision_tree_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",decision_tree,15,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_decision_tree_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",decision_tree,16,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_decision_tree_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",decision_tree,17,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_random_forest_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",random_forest,2,71,71,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_random_forest_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",random_forest,3,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_random_forest_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",random_forest,4,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_random_forest_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",random_forest,5,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_random_forest_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",random_forest,6,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_random_forest_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",random_forest,7,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_random_forest_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",random_forest,8,74,74,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_random_forest_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",random_forest,9,72,72,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_random_forest_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",random_forest,10,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_random_forest_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",random_forest,11,76,76,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_random_forest_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",random_forest,13,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_random_forest_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",random_forest,14,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_random_forest_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",random_forest,15,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_random_forest_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",random_forest,16,73,73,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0
+20260505T173100Z,ml,ml_random_forest_8attrs,8,8_attrs,"[""hr_mean"", ""hrv_rmssd"", ""hrv_sdnn"", ""eda_mean"", ""eda_std"", ""eda_scr_count"", ""temp_mean"", ""temp_slope""]",random_forest,17,75,75,0,0.0,0,0,0,0.0,0.0,0.0,0.0,0.0

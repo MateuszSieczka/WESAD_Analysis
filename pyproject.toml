@@ -1,0 +1,24 @@
+[project]
+name = "wesad"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "MateuszSieczka",email = "113633794+MateuszSieczka@users.noreply.github.com"}
+]
+requires-python = "^3.14"
+dependencies = [
+    "numpy (>=2.4.3,<3.0.0)",
+    "pandas (>=3.0.1,<4.0.0)",
+    "scikit-learn (>=1.8.0,<2.0.0)",
+    "scikit-fuzzy (>=0.5.0,<0.6.0)",
+    "scipy (>=1.17.1,<2.0.0)",
+    "matplotlib (>=3.10.8,<4.0.0)",
+    "ucimlrepo (>=0.0.7,<0.0.8)",
+    "scipy-stubs (>=1.17.1,<1.18.0)",
+    "python-docx (>=1.2.0,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

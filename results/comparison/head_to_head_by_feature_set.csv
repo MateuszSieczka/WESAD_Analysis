@@ -1,0 +1,4 @@
+n_attrs,fuzzy_config_id,fuzzy_accuracy,fuzzy_f1_macro,fuzzy_f1_weighted,fuzzy_time_ms,fuzzy_fallback_rate,ml_config_id,ml_model,ml_accuracy,ml_f1_macro,ml_f1_weighted,ml_time_ms,delta_f1_macro_ml_minus_fuzzy,delta_accuracy_ml_minus_fuzzy
+3,fuzzy_gaussmf_7mf_3attrs,0.61,0.478,0.5873,0.041,0.0,ml_random_forest_3attrs,random_forest,0.657,0.5552,0.6466,0.342,0.0772,0.047
+5,fuzzy_gaussmf_5mf_5attrs,0.6796,0.5467,0.6555,0.047,0.0,ml_logistic_regression_5attrs,logistic_regression,0.7023,0.666,0.7137,0.002,0.1193,0.0227
+8,fuzzy_gaussmf_5mf_8attrs,0.6724,0.5481,0.6525,0.116,0.0,ml_logistic_regression_8attrs,logistic_regression,0.7005,0.6702,0.7155,0.002,0.1221,0.0281

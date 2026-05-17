@@ -432,3 +432,56 @@ def chart_ga_weights_separated(ga_summary: pd.DataFrame) -> list[Path]:
         plt.close(fig)
 
     return saved_paths
+
+
+def chart_wilcoxon_test(deltas: pd.DataFrame) -> Path:
+    """Boxplot różnic wyników ML vs Fuzzy na foldach, z wynikami testu Wilcoxona."""
+    import scipy.stats as stats  # Lokalny import tylko dla testu
+
+    n_attrs_list = sorted(deltas["n_attrs"].unique())
+
+    data_to_plot = []
+    labels = []
+    p_values = []
+
+    for n_attr in n_attrs_list:
+        # Analizujemy różnice dla poszczególnych ilości cech
+        subset = deltas[deltas["n_attrs"] == n_attr]["delta_f1_macro_ml_minus_fuzzy"].dropna()
+        data_to_plot.append(subset.values)
+        labels.append(f"{n_attr} cech")
+
+        # Obliczenie testu Wilcoxona dla par
+        if len(subset) > 0:
+            res = stats.wilcoxon(subset)
+            p_values.append(res.pvalue)
+        else:
+            p_values.append(float('nan'))
+
+    fig, ax = plt.subplots(figsize=(7, 5))
+
+    # Wykres pudełkowy (boxplot)
+    bp = ax.boxplot(data_to_plot, patch_artist=True, labels=labels, zorder=1)
+
+    # Kolorowanie pudełek
+    for box in bp['boxes']:
+        box.set_facecolor('#cce5df')
+        box.set_alpha(0.7)
+
+    # Naniesienie punktów na pudełka (żeby widzieć rozrzut każdego z 15 badanych)
+    for i, data in enumerate(data_to_plot):
+        x = np.random.normal(i + 1, 0.04, size=len(data))
+        ax.scatter(x, data, color='#4c78a8', alpha=0.7, s=20, zorder=2)
+
+        # Wypisanie wyliczonego na żywo p-value nad wykresem
+        y_max = max(data) if len(data) > 0 else 0
+        ax.text(i + 1, y_max + 0.01, f"p = {p_values[i]:.4f}", ha='center', fontsize=9, fontweight='bold')
+
+    # Czerwona, przerywana linia - próg różnicy = 0
+    ax.axhline(0, color='#e45756', linestyle='--', linewidth=1.5, zorder=0)
+
+    ax.set_title("Rozkład różnic Macro F1 (ML - Fuzzy) per badany\n(wraz z p-value z testu statystycznego Wilcoxona)")
+    ax.set_ylabel("Delta Macro F1 (Wartości > 0 faworyzują ML)")
+    ax.grid(axis="y", linestyle="--", alpha=0.5)
+
+    # Wykorzystuje istniejącą w module funkcję
+    return save_figure("10_wilcoxon_deltas.png")

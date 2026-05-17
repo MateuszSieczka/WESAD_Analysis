@@ -26,7 +26,7 @@ from report.charts import (
     chart_mf_type_effect_separated,
     chart_fallback_rate_separated,
     chart_ga_class_suppression,
-    chart_ga_weights_separated,
+    chart_ga_weights_separated, chart_wilcoxon_test,
 )
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -73,6 +73,7 @@ def main() -> None:
         tables["head_to_head"], tables["fuzzy_summary"], tables["ml_summary"]
     )
     chart_per_subject_delta(tables["per_subject_deltas"])
+    chart_wilcoxon_test(tables["per_subject_deltas"])
     chart_speed_vs_quality(tables["fuzzy_summary"], tables["ml_summary"])
 
     chart_confusion_matrix(
